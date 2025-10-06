@@ -214,3 +214,159 @@ body {
 .products{
   margin-bottom: 50px;
 }
+/* Brand Slider */
+.brands {
+  text-align: center;
+  padding: 80px 8%;
+  background-color: #fff;
+}
+
+.brands h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #CC222A;
+}
+
+.brand-slider {
+  overflow: hidden;
+  position: relative;
+}
+
+.brand-track {
+  display: flex;
+  gap: 60px;
+  animation: scrollBrands 25s linear infinite;
+}
+
+.brand-track img {
+  height: 80px;
+  width: auto;
+  transition: transform 0.3s ease;
+  opacity: 0.9;
+}
+
+.brand-track img:hover {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+@keyframes scrollBrands {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+/* Footer */
+.footer {
+  background-color: #222;
+  color: #ddd;
+  padding: 60px 8% 30px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  border-bottom: 1px solid #444;
+  padding-bottom: 40px;
+}
+
+.footer-col h3 {
+  color: #fff;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+.footer-col h4 {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.footer-col h4::after {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 2px;
+  background-color: #CC222A;
+  margin-top: 8px;
+}
+
+.footer-col p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+  color: #CC222A;
+}
+
+.social-icons {
+  margin-top: 15px;
+  display: flex;
+  gap: 12px;
+}
+
+.social-icons img {
+  width: 26px;
+  height: 26px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+  filter: brightness(0) invert(0.7) sepia(1) hue-rotate(310deg);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+/* WhatsApp Floating Button (Left Bottom) */
+.whatsapp-float {
+  position: fixed;
+  left: 25px;
+  bottom: 25px;
+  z-index: 1000;
+  background-color: #25d366;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.whatsapp-float img {
+  width: 58px;
+  height: 58px;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+
+
+
+
